@@ -3,7 +3,7 @@ scipy>=1.12.0
 joblib==1.6.0
 # Cython==0.29.10
 pandas>=3.1.0,<4
-scikit-learn>=1.4.0
+scikit-learn>=1.9.1
 wfdb
 torch>=2.15.0
 torchvision>=0.29.2
